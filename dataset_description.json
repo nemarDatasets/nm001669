@@ -1,0 +1,36 @@
+{
+  "Name": "A magnetoencephalography dataset during three-dimensional reaching movements for brain-computer interfaces",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Hong Gi Yeom",
+    "June Sic Kim",
+    "Chun Kee Chung"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.c.6431021.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.c.6431021.v1"
+    },
+    {
+      "DOI": "10.6084/m9.figshare.22104839.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.22104839.v1"
+    }
+  ],
+  "EthicsApprovals": [
+    "The experimental procedures were approved by the Institutional Review Board of the Seoul National University Hospital (approval number: 1105-095-363)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "tSSS",
+      "Description": "Upstream spatiotemporal signal space separation"
+    },
+    {
+      "Name": "MNE-Python",
+      "Version": "1.13.2",
+      "Description": "FIF de-identification and BIDS conversion"
+    }
+  ],
+  "Version": "1.0.0"
+}

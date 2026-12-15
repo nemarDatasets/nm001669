@@ -1,0 +1,28 @@
+{
+  "TaskName": "reaching3d",
+  "Manufacturer": "Elekta",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 600.614990234375,
+  "SoftwareFilters": {
+    "tSSS": {
+      "Description": "Spatiotemporal signal space separation applied upstream"
+    }
+  },
+  "RecordingDuration": 637.3467299752573,
+  "RecordingType": "continuous",
+  "DewarPosition": "n/a",
+  "DigitizedLandmarks": true,
+  "DigitizedHeadPoints": false,
+  "MEGChannelCount": 306,
+  "MEGREFChannelCount": 0,
+  "ContinuousHeadLocalization": false,
+  "HeadCoilFrequency": [],
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 1,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 3,
+  "TriggerChannelCount": 9,
+  "TaskDescription": "Right-arm center-out reaching toward four three-dimensional visual target corners.",
+  "ManufacturersModelName": "Neuromag VectorView"
+}

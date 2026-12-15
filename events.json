@@ -1,0 +1,11 @@
+{
+  "trial_type": {
+    "Description": "Source digital trigger value without an inferred condition mapping"
+  },
+  "value": {
+    "Description": "Original digital trigger code"
+  },
+  "sample": {
+    "Description": "Zero-based sample relative to converted recording start"
+  }
+}
