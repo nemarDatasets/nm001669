@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Hong Gi Yeom": {
+      "orcid": "0000-0002-5323-413X"
+    },
+    "June Sic Kim": {},
+    "Chun Kee Chung": {
+      "orcid": "0000-0003-3485-2327"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.c.6431021.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.22104839.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001669",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001669",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02454-y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "A magnetoencephalography dataset during three-dimensional reaching movements for brain-computer interfaces",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "meg"
+  ],
+  "resource_type_specific": "MEG Dataset",
+  "sizes": [
+    "16.32 GB (19 files)"
+  ],
+  "formats": [
+    ".fif",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "A derivative magnetoencephalography (MEG) dataset recorded during three-dimensional right-arm center-out reaching movements toward four visual targets, intended for brain-computer interface research. It includes 18 continuous tSSS-filtered recordings from nine participants with two sessions each, converted to BIDS with 306 MEG sensors and auxiliary channels. Trigger events are preserved as zero-duration onsets.",
+  "methods_description": "Whole-head MEG with 306 sensors was recorded at about 600.615 Hz while participants performed right-arm center-out reaching toward upper-left, upper-right, bottom-left and bottom-right targets. Spatiotemporal signal space separation was applied upstream. Conversion to BIDS used MNE-Python, with no additional filtering, ICA or resampling. Accelerometer channels were relabeled as MISC.",
+  "keywords": [
+    {
+      "term": "Magnetoencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
+    },
+    {
+      "term": "MEG"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "reaching movement"
+    },
+    {
+      "term": "motor control"
+    },
+    {
+      "term": "tSSS"
+    }
+  ],
+  "source_hash": "e8f9a67d16a0ba38b6ef951db6b9f305eea7943d395b9c313d7ef9be0986c487"
+}
