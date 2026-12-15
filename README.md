@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001669-blue)](https://doi.org/10.82901/nemar.nm001669)
+
 # A magnetoencephalography dataset during three-dimensional reaching movements for brain-computer interfaces
 
 Derivative MEG from all nine participants and two sessions each in the continuous tSSS-filtered portion of the three-dimensional reaching-movement collection.
